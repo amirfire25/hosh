@@ -23,7 +23,7 @@ from telegram.ext import (
 # =====================================================
 
 # توکن ربات را اینجا قرار بده
-BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
+BOT_TOKEN = "9096028943:AAEvrT6hOjQCDO8o2JeHkkOUpoD8t4i08C4"
 
 BOT_NAME = "آریا"
 
